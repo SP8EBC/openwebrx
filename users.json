@@ -1,0 +1,13 @@
+[
+    {
+        "user": "admin",
+        "enabled": true,
+        "must_change_password": false,
+        "password": {
+            "encoding": "hash",
+            "value": "0a9770bfa89282d7f904fc57bcc90580c2c50b85603c9126e10dba4571ce5df9",
+            "algorithm": "sha256",
+            "salt": "c3b4d3dcc021272d8b76e0d3f5a181421352162eba9e55e7b048fc375e470550"
+        }
+    }
+]

@@ -1,0 +1,41 @@
+{
+    "version": 8,
+    "sdrs": {
+        "rtlsdr": {
+            "name": "RTL-SDR",
+            "type": "rtl_sdr",
+            "rf_gain": 20.0,
+            "direct_sampling": 0,
+            "profiles": {
+                "2m": {
+                    "name": "2m",
+                    "center_freq": 145000000,
+                    "rf_gain": 29,
+                    "samp_rate": 2048000,
+                    "start_freq": 145725000,
+                    "start_mod": "nfm",
+                    "tuning_step": "5000"
+                },
+                "7cf78771-4fc6-450d-8e42-b97630ac4fe5": {
+                    "name": "100MHz",
+                    "center_freq": 100000000,
+                    "samp_rate": 3200000,
+                    "start_freq": 101000000,
+                    "start_mod": "wfm",
+                    "tuning_step": 50000
+                },
+                "d3ba1654-fdf2-46a2-b497-cf0fb1d23a97": {
+                    "name": "868MHz",
+                    "center_freq": 868000000,
+                    "samp_rate": 3200000,
+                    "start_freq": 868200000,
+                    "start_mod": "lora-fanet",
+                    "tuning_step": 50000,
+                    "rf_gain": 25.0
+                }
+            },
+            "services": true,
+            "lfo_offset": 2000
+        }
+    }
+}
